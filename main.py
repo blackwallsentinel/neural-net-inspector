@@ -18,9 +18,9 @@ def get_model_structure(model_path):
         dtype = onnx.TensorProto.DataType.Name(inp.type.tensor_type.elem_type)
         print(f"Name: {inp.name:<20} | Shape: {str(shape):<15} | Type: {dtype}")
 
-    print("\n[LAYERS / NODES]")
-    print(f"{'OP TYPE':<15} | {'NAME':<25} | {'INPUTS'}")
-    print("-" * 60)
+    #print("\n[LAYERS / NODES]")
+    #print(f"{'OP TYPE':<15} | {'NAME':<25} | {'INPUTS'}")
+    #print("-" * 60)
     for node in graph.node:
        # print(f"{node.op_type:<15} | {node.name[:25]:<25} | {node.input}")
        pass
