@@ -35,5 +35,6 @@ def get_model_structure(model_path):
    
 
 if __name__ == "__main__":
-    get_model_structure("model_int8.onnx")
-    get_model_structure("convit_small_Opset18.onnx")
+    #get_model_structure("model_int8.onnx")
+    pass
+
