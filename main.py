@@ -1,8 +1,5 @@
 import onnx
 from onnx import shape_inference
-import onnxruntime as ort
-import numpy as np
-import sys
 from InquirerPy import inquirer
 from InquirerPy.base.control import Choice
 
